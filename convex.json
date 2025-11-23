@@ -1,0 +1,8 @@
+{
+  "node": {
+    "externalPackages": [
+      "openai"
+    ]
+  },
+  "httpRoutes": "convex/http.ts"
+}
